@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VVIT Time Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .header {
+            text-align: center;
+        }
+        .header img {
+            width: 120px;
+        }
+        h2, h3 {
+            margin: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 6px;
+            text-align: center;
+        }
+        .left {
+            text-align: left;
+        }
+        .footer {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <!-- Replace logo.png with your VVIT logo file -->
+    <img src="C:\Users\ramin\Downloads\vit logo" alt="VVIT Logo">
+    <h2>Vasireddy Venkatadri Institute of Technology</h2>
+    <h3>Academic Year: 2025–26</h3>
+    <p><b>II B.Tech – II Sem (R23) | Section: B | Room No: A-103</b></p>
+    <p><b>Class Teacher:</b> Mr. P. Satish Kumar</p>
+</div>
+
+<!-- Timetable -->
+<table>
+    <tr>
+        <th>Day</th>
+        <th>08:20-09:10</th>
+        <th>09:10-10:00</th>
+        <th>10:00-10:20</th>
+        <th>10:20-11:10</th>
+        <th>11:10-12:00</th>
+        <th>12:00-12:50</th>
+        <th>12:50-01:40</th>
+        <th>01:40-02:30</th>
+        <th>02:30-02:50</th>
+        <th>02:50-03:50</th>
+    </tr>
+
+    <tr>
+        <th>MON</th>
+        <td>CN</td>
+        <td>MEFA</td>
+        <td rowspan="6">B<br>R<br>E<br>A<br>K</td>
+        <td>OS</td>
+        <td>DBMS</td>
+        <td rowspan="6">L<br>U<br>N<br>C<br>H</td>
+        <td>P&S</td>
+        <td>COUNS</td>
+        <td rowspan="6">B<br>R<br>E<br>A<br>K</td>
+        <td>CN</td>
+    </tr>
+
+    <tr>
+        <th>TUE</th>
+        <td>OS</td>
+        <td>FSD</td>
+        <td>0S&CN LAB</td>
+        <td>OS&CN LAB</td>
+        <td>P&S</td>
+        <td>CN</td>
+        <td>DBMS</td>
+    </tr>
+
+    <tr>
+        <th>WED</th>
+        <td>CN</td>
+        <td>OS</td>
+        <td>DBMS</td>
+        <td>P&S</td>
+        <td>FSD</td>
+        <td>FSD</td>
+        <td>MEFA</td>
+    </tr>
+
+    <tr>
+        <th>THU</th>
+        <td>DBMS</td>
+        <td>FSD</td>
+        <td>P&S</td>
+        <td>OS</td>
+        <td>MEFA</td>
+        <td>DBMS</td>
+        <td>DTI</td>
+    </tr>
+
+    <tr>
+        <th>FRI</th>
+        <td>MEFA</td>
+        <td>P&S</td>
+        <td>OS</td>
+        <td>VERBAL</td>
+        <td>CN</td>
+        <td>CLUBS</td>
+        <td>CLUBS</td>
+    </tr>
+
+    <tr>
+        <th>SAT</th>
+        <td>REASONING</td>
+        <td>QUANT</td>
+        <td>DTI</td>
+        <td>MEFA</td>
+        <td>DBMS LAB</td>
+        <td>DBMS LAB</td> 
+        <td>FSD</td>
+    </tr>
+</table>
+
+<!-- Subject Details -->
+<h3>Subject & Faculty Details</h3>
+<table>
+    <tr>
+        <th>S.No</th>
+        <th>Subject</th>
+        <th>Faculty</th>
+    </tr>
+    <tr><td>1</td><td>MEFA</td><td>Miss. Syed Sabiha Parveen</td></tr>
+    <tr><td>2</td><td>P&S</td><td>Dr. P. V. Ramana</td></tr>
+    <tr><td>3</td><td>OS</td><td>Mrs. Sk. Smeerunnisa</td></tr>
+    <tr><td>4</td><td>DBMS</td><td>Dr. O. Aruna Sri</td></tr>
+    <tr><td>5</td><td>CN</td><td>Mr. Y. Suresh</td></tr>
+    <tr><td>6</td><td>FSD</td><td>Mr. P. Satish Kumar</td></tr>
+    <tr><td>7</td><td>DTI</td><td>Mr. K. Ravi Kumar</td></tr>
+</table>
+
+<!-- Footer -->
+<div class="footer">
+    <p><b>HoD, CSE</b></p>
+    <p><b>Dean of Academics</b></p>
+    <p><b>Principal</b></p>
+</div>
+
+</body>
+</html>

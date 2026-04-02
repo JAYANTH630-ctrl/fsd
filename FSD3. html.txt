@@ -1,0 +1,12 @@
+<!DocType html>
+<html>
+<head>
+    <title>using links</title>
+</head>
+<body>
+<h2>using links</h2>
+     <p><a href="" target="_blank">w3 schools</a></p>
+     <p><a href="https://www.flipkart.com" target="_blank">flipkart</a></p>
+     <p><a href="https://www.youtube.com" target="_blank">youtube</a></p>
+</body>
+</html>

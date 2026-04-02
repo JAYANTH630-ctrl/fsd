@@ -1,0 +1,12 @@
+body::before {
+    content: "";
+    position: fixed;              /* stays in place while scrolling */
+    top: 50%;                     /* halfway down the page */
+    left: 50%;
+    width: 100vw;
+    height: 300px;                /* adjust as needed */
+    background: url("image.jpg") no-repeat center / contain;
+    transform: translate(-50%, -50%) rotate(-10deg);  /* tilt horizontally */
+    z-index: -1;                  /* keep it behind content */
+    pointer-events: none;         /* so it doesn't block clicks */
+}

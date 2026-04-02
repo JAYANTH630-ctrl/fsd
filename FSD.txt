@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lists Example</title>
+</head>
+<body>
+
+    <h1>Working of Lists in HTML</h1>
+
+    <!-- Unordered List -->
+    <h2>1. Unordered List</h2>
+    <p>Displays items with bullet points.</p>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+    </ul>
+
+    <!-- Ordered List -->
+    <h2>2. Ordered List</h2>
+    <p>Displays items with numbers.</p>
+    <ol>
+        <li>Wake up</li>
+        <li>Brush teeth</li>
+        <li>Go to college</li>
+    </ol>
+
+    <!-- Description List -->
+    <h2>3. Description List</h2>
+    <p>Used for terms and their descriptions.</p>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Hyper Text Markup Language</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+
+        <dt>JavaScript</dt>
+        <dd>Used to make web pages interactive</dd>
+    </dl>
+
+</body>
+</html>
